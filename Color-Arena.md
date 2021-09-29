@@ -1,0 +1,1 @@
+Game where players need to run around the field, changing color of the tiles and collecting items to get the most points.
